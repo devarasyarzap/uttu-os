@@ -1,0 +1,8 @@
+{
+  "name": "UTTU OS Landing Page",
+  "description": "A professional landing page for UTTU OS, a custom Linux-based multimedia operating system.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
